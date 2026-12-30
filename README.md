@@ -5,7 +5,7 @@ This is a [Universal Resolver](https://github.com/decentralized-identity/univers
 ## Specifications
 
 - [Decentralized Identifiers](https://www.w3.org/TR/did-core/)
-- [did:definitiveid Method Specification](https://github.com/davidgarciavargroupiberia/did-definitiveid-method-spec/blob/main/spec.md)
+- [did:definitiveid Method Specification](https://github.com/WiseSecurityVarGroup/did-definitiveid-method-spec/blob/main/spec.md)
 
 ## Example DIDs
 
